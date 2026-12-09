@@ -1,3 +1,6 @@
 venv313/
 mlruns/
-mlflow.db/
+mlflow.db
+model/
+token.txt
+__pycache__/
